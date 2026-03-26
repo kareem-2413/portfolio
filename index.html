@@ -1,0 +1,999 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Kareem Basha Shaik — Data Analyst Portfolio Dashboard" />
+  <title>Kareem Basha Shaik — Data Analyst</title>
+
+  <!-- ── Tailwind CSS CDN ── -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand:      '#2563EB',
+            brandDark:  '#1d4ed8',
+            accent:     '#10B981',
+            accentDark: '#059669',
+            panel:      '#F8FAFC',
+            border:     '#E2E8F0',
+            muted:      '#64748B',
+            surface:    '#FFFFFF',
+          },
+          fontFamily: {
+            display: ['Syne', 'sans-serif'],
+            body:    ['DM Sans', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- ── Font Awesome Icons ── -->
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- ── Custom Stylesheet ── -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+<div class="layout">
+
+  <!-- ═══════════════════════════════════════════
+       SIDEBAR (Sticky Left Panel)
+  ════════════════════════════════════════════ -->
+  <aside class="sidebar" id="sidebar">
+
+    <!-- Profile block -->
+    <div class="text-center mb-4">
+      <div class="relative inline-block">
+        <img src="profile.png"
+             alt="Kareem Basha Shaik"
+             class="w-40 h-40 rounded-full object-cover mx-auto"
+             style="border: 3px solid #3568d6;"
+             onerror="this.style.display='none';
+                      document.getElementById('avatarFallback').style.display='flex';" />
+        <!-- Fallback initials avatar -->
+        <div id="avatarFallback"
+             class="w-40 h-40 rounded-full mx-auto items-center justify-center
+                    text-white font-bold text-xl"
+             style="display:none; background:linear-gradient(135deg,#3568d6,#10B981);">
+          KB
+        </div>
+        <!-- Online indicator -->
+        <span class="absolute bottom-0 right-1 w-3.5 h-3.5 bg-accent
+                     rounded-full border-2 border-white"></span>
+      </div>
+
+      <h1 class="font-display font-bold text-sm mt-3 text-gray-900 leading-tight">
+        Kareem Basha Shaik
+      </h1>
+      <p class="text-xs text-brand font-semibold mt-1">Data Analyst</p>
+      <p class="text-xs text-muted mt-2 leading-relaxed px-2">
+        Entry-level Data Analyst and career transitioner from US healthcare operations, leveraging SQL, Excel, and Python to deliver actionable data-driven insights.
+      </p>
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- Quick stat pills -->
+    <div class="grid grid-cols-3 gap-2 mb-4">
+      <div class="text-center bg-blue-50 rounded-lg py-2">
+        <div class="font-display font-bold text-brand text-base leading-none">6+</div>
+        <div class="text-xs text-muted mt-0.5">Projects</div>
+      </div>
+      <div class="text-center bg-green-50 rounded-lg py-2">
+        <div class="font-display font-bold text-accent text-base leading-none">7</div>
+        <div class="text-xs text-muted mt-0.5">Certs</div>
+      </div>
+      <div class="text-center bg-purple-50 rounded-lg py-2">
+        <div class="font-display font-bold text-purple-600 text-base leading-none">2</div>
+        <div class="text-xs text-muted mt-0.5">Apps</div>
+      </div>
+    </div>
+
+    <!-- Core tools tags -->
+    <div class="mb-4">
+      <p class="text-xs font-semibold text-muted uppercase tracking-wider mb-2">
+        Core Tools
+      </p>
+      <div class="flex flex-wrap gap-1.5">
+        <span class="tag">SQL</span>
+        <span class="tag">Power BI</span>
+        <span class="tag green">Python</span>
+        <span class="tag green">Tableau</span>
+        <span class="tag orange">Excel</span>
+        <span class="tag purple">ML</span>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- Navigation -->
+    <nav class="flex flex-col gap-1 mb-4">
+      <a href="#kpis"        class="nav-item"><i class="fas fa-chart-bar"></i>    Dashboard</a>
+      <a href="#featured"    class="nav-item"><i class="fas fa-folder-open"></i>  Internships & Projects</a>
+      <a href="#internships" class="nav-item"><i class="fas fa-briefcase"></i>    Experience</a>
+      <a href="#skills"      class="nav-item"><i class="fas fa-tools"></i>        Skills</a>
+      <a href="#certs"       class="nav-item"><i class="fas fa-certificate"></i>  Certificates</a>
+      <a href="#contact"     class="nav-item"><i class="fas fa-paper-plane"></i>  Contact</a>
+    </nav>
+
+    <div class="divider"></div>
+
+    <!-- Social icons -->
+    <div class="flex gap-3 justify-center mb-4">
+      <a href="https://www.linkedin.com/in/kareembashaanalyst/" target="_blank"
+         class="w-8 h-8 rounded-lg flex items-center justify-center
+                text-brand hover:bg-blue-50 transition" title="LinkedIn">
+        <i class="fab fa-linkedin"></i>
+      </a>
+      <a href="mailto:kareembashashaik2401@gmail.com"
+         class="w-8 h-8 rounded-lg flex items-center justify-center
+                text-brand hover:bg-blue-50 transition" title="Email">
+        <i class="fas fa-envelope"></i>
+      </a>
+      <a href="https://github.com/kareem-2413" target="_blank"
+         class="w-8 h-8 rounded-lg flex items-center justify-center
+                text-gray-600 hover:bg-gray-100 transition" title="GitHub">
+        <i class="fab fa-github"></i>
+      </a>
+      <a href="https://wa.me/919381582968" target="_blank"
+         class="w-8 h-8 rounded-lg flex items-center justify-center
+                text-green-600 hover:bg-green-50 transition" title="WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+      </a>
+    </div>
+
+    <!-- Resume download button -->
+    <a href="shaik kareem basha Resume.pdf" download
+       class="btn-primary w-full justify-center text-center mt-auto">
+      <i class="fas fa-download text-xs"></i> Download Resume
+    </a>
+
+  </aside>
+
+  <!-- Mobile overlay (closes sidebar on tap) -->
+  <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+  <!-- ═══════════════════════════════════════════
+       MAIN AREA
+  ════════════════════════════════════════════ -->
+  <div class="main-content">
+
+    <!-- ─── TOP BAR ─────────────────────────────── -->
+    <header class="topbar">
+      <!-- Left: mobile menu button + breadcrumb -->
+      <div class="flex items-center gap-3">
+        <button id="mobileMenuBtn"
+                class="w-8 h-8 rounded-lg border border-gray-200 flex items-center
+                       justify-center text-gray-600 hover:bg-gray-100 lg:hidden">
+          <i class="fas fa-bars text-sm"></i>
+        </button>
+        <div class="hidden sm:flex items-center gap-2 text-xs text-muted">
+          <i class="fas fa-th-large text-brand"></i>
+          <span class="font-semibold text-brand">KAREEM BASHA</span>
+          <span>/</span>
+          <span>Data Analyst</span>
+        </div>
+      </div>
+
+      <!-- Right: action buttons -->
+      <div class="flex items-center gap-2">
+        <a href="https://www.linkedin.com/in/kareembashaanalyst/" target="_blank"
+           class="btn-outline hidden sm:inline-flex py-2">
+          <i class="fab fa-linkedin text-xs"></i> Connect
+        </a>
+        <a href="shaik kareem basha Resume.pdf" target="_blank"
+           class="btn-outline py-2">
+          <i class="fas fa-eye text-xs"></i> Resume
+        </a>
+        <a href="shaik kareem basha Resume.pdf" download
+           class="btn-primary py-2">
+          <i class="fas fa-download text-xs"></i>
+          <span class="hidden sm:inline">Download</span>
+        </a>
+      </div>
+    </header>
+
+    <!-- ─── SCROLL AREA ──────────────────────────── -->
+    <div class="scroll-area" id="scrollArea">
+
+      <!-- ══════════════════════════════════════════
+           SECTION 1 — KPI STRIP
+      ══════════════════════════════════════════ -->
+      <section id="kpis" class="mb-10 fade-up">
+        
+        <!-- KPI tiles -->
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
+
+          <div class="kpi-card">
+            <div class="kpi-icon" style="background:#EFF6FF;">
+              <i class="fas fa-folder-open" style="color:#2563EB;"></i>
+            </div>
+            <div class="kpi-value text-blue-600">6+</div>
+            <div class="kpi-label">Total Projects</div>
+            <div class="kpi-sub">BI · SQL · Python</div>
+          </div>
+
+          <div class="kpi-card">
+            <div class="kpi-icon" style="background:#ECFDF5;">
+              <i class="fas fa-tools" style="color:#10B981;"></i>
+            </div>
+            <div class="kpi-value text-green-600">5+</div>
+            <div class="kpi-label">Tools Mastered</div>
+            <div class="kpi-sub">SQL · Power BI · Python · Tableau · Excel</div>
+          </div>
+
+          <div class="kpi-card">
+            <div class="kpi-icon" style="background:#FFF7ED;">
+              <i class="fas fa-industry" style="color:#EA580C;"></i>
+            </div>
+            <div class="kpi-value text-orange-500">4</div>
+            <div class="kpi-label">Domains Covered</div>
+            <div class="kpi-sub">HR · Sales · Healthcare · Finance</div>
+          </div>
+
+          <div class="kpi-card">
+            <div class="kpi-icon" style="background:#F5F3FF;">
+              <i class="fas fa-briefcase" style="color:#7C3AED;"></i>
+            </div>
+            <div class="kpi-value text-purple-600">2</div>
+            <div class="kpi-label">Internships</div>
+            <div class="kpi-sub">Kulture hire</div>
+          </div>
+
+        </div>
+
+        <!-- Context bar -->
+        <div class="mt-4 bg-white rounded-xl border border-gray-200 p-4
+                    flex flex-wrap gap-x-8 gap-y-3">
+          <div>
+            <p class="text-xs text-muted mb-1 font-medium uppercase tracking-wide">
+              past Role
+            </p>
+            <p class="text-sm font-semibold text-gray-800">
+              U.S. Healthcare Claims Examiner · Carelon Global Solutions
+            </p>
+          </div>
+          <div>
+            <p class="text-xs text-muted mb-1 font-medium uppercase tracking-wide">
+              Education
+            </p>
+            <p class="text-sm font-semibold text-gray-800">
+              B.Sc. Computer Applications · Rayalaseema University
+            </p>
+          </div>
+          <div class="ml-auto flex items-center">
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5
+                         bg-green-50 text-green-700 rounded-full text-xs font-semibold">
+              <span class="w-2 h-2 rounded-full bg-green-500 inline-block animate-pulse"></span>
+              Open to Full-time Roles
+            </span>
+          </div>
+        </div>
+
+        
+        
+      </section>
+       <!-- ══════════════════════════════════════════
+           SECTION 2 — INTERNSHIPS
+      ══════════════════════════════════════════ -->
+      <section id="featured" class="mb-10 fade-up">
+        <div class="section-title"> INTERNSHIPS </div>
+
+        <!-- Primary 3 cards -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-5">
+
+          <!-- Billing Analysis -->
+          <div class="project-card" data-category="sql bi excel">
+        <div class="project-slider">
+    <img src="kulture hire 1.png" class="slide" alt="Billing Trends">
+    <img src="kulture hire 2.png" class="slide" alt="Billing Insights">
+    <img src="kulture hire 3.png" class="slide" alt="Billing Trends">
+    <img src="kulture hire 4.png" class="slide" alt="Billing Insights">
+  </div>
+
+  <div class="flex flex-wrap gap-1.5">
+    <span class="tag">SQL</span>
+    <span class="tag">Power BI</span>
+    <span class="tag orange">Excel</span>
+  </div>
+
+  <div>
+    <h3 class="font-bold text-gray-900 text-base leading-tight">
+      DATA ANALYST INTERN KULTURE HIRE
+    </h3>
+    <p class="text-xs text-muted mt-1">
+     Worked as a Data Analyst Intern at KultureHire to analyze Gen-Z survey data and build interactive dashboards in Excel, uncovering insights on career aspirations, learning preferences, and workplace expectations.<BR>
+Delivered data-driven insights to support HR strategy, hiring decisions, and employee experience optimization.
+    </p>
+  </div>
+
+  <div class="bg-blue-50 rounded-lg px-3 py-2">
+    <p class="text-xs text-muted font-medium">Key Result</p>
+    <p class="text-sm font-bold text-brand mt-0.5">
+      📊 Analyzed data from 485 respondents across 385 pincodes to identify behavioral trends<BR>
+🌍 Identified Hybrid work model (15+ office days) as the most preferred setup among Gen-Z<BR>
+👨‍👩‍👧 Found Parents (159 responses) as the strongest influence on career decisions<BR>
+📚 Discovered Self-paced learning (330 respondents) as the most preferred learning method<BR>
+💼 Highlighted top career choices including Design (155) and Business Operations (100)<BR>
+💰 Identified ₹31k–40k salary range as the most expected starting salary <BR>
+    </p>
+  </div>
+
+  <a href="https://github.com/kareem-2413/DATA-ANALYST-INTERNSHIP" target="_blank"
+     class="btn-outline py-2 text-center justify-center text-sm">
+    <i class="fab fa-github text-xs"></i> View Project
+  </a>
+
+</div>
+
+          <!-- HR Attrition -->
+          <div class="project-card">
+            <div class="project-slider">
+    <img src="mis 1.png" class="slide" alt="Billing Trends">
+    <img src="mis 2.png" class="slide" alt="Billing Insights">
+  </div>
+            <div class="flex flex-wrap gap-1.5">
+              <span class="tag green">Power Bi</span>
+              <span class="tag green">sql</span>
+              <span class="tag">Finance</span>
+            </div>
+            <div>
+              <h3 class="font-bold text-gray-900 text-base leading-tight">
+                MIS ANALYST INTERNSHIP IN KULTURE HIRE
+              </h3>
+              <p class="text-xs text-muted mt-1">
+                Worked as an MIS Analyst Intern to design an interactive Sales Dashboard using Excel and Power BI for tracking KPIs, revenue trends, and operational performance.<BR>
+Delivered actionable insights across regions, products, and channels to support data-driven business decisions.
+              </p>
+            </div>
+            <div class="bg-green-50 rounded-lg px-3 py-2">
+              <p class="text-xs text-muted font-medium">Key Result</p>
+              <p class="text-sm font-bold text-accent mt-0.5">
+                📈 Analyzed ₹77.5M+ revenue and 1500+ orders to monitor overall business performance<br>
+🌍 Identified North region as highest revenue contributor (~19.7M)<br>
+🛍 Highlighted Phone category (62M revenue) as top-performing product<br>
+📉 Evaluated monthly sales trends, with peak performance in March (~20.6M)<br>
+⏱ Monitored average fulfillment time (~7.7 days) and warehouse efficiency<br>
+💰 Compared expense vs revenue, identifying Marketing as highest cost and impact area<br>
+              </p>
+            </div>
+            <a href="https://github.com/kareem-2413/MIS-ANALYST-INTERNSHIP" target="_blank"
+               class="btn-outline py-2 text-center justify-center text-sm"
+               style="color:#10B981; border-color:#10B981;">
+              <i class="fab fa-github text-xs"></i> View Project
+            </a>
+          </div>
+ </div>
+</section>
+
+      <!-- ══════════════════════════════════════════
+           SECTION 2 — FEATURED PROJECTS
+      ══════════════════════════════════════════ -->
+      <section id="featured" class="mb-10 fade-up">
+        <div class="section-title">Featured Projects</div>
+
+        <!-- Primary 3 cards -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-5">
+
+          <!-- Billing Analysis -->
+          <div class="project-card" data-category="sql bi finance">
+        <div class="project-slider">
+    <img src="billing dashboard 1.png" class="slide" alt="Billing Trends">
+    <img src="billing dashboard 2.png" class="slide" alt="Billing Insights">
+    
+  </div>
+
+  <div class="flex flex-wrap gap-1.5">
+    <span class="tag">SQL</span>
+    <span class="tag">Power BI</span>
+    <span class="tag orange">Finance</span>
+  </div>
+
+  <div>
+    <h3 class="font-bold text-gray-900 text-base leading-tight">
+      AI-Powered Billing Loss Analysis & Prediction Dashboards
+    </h3>
+    <p class="text-xs text-muted mt-1">
+      Analyzed billing inefficiencies across projects, employees, and departments to uncover revenue leakage patterns using Power BI and SQL.<br>
+      Built an AI-enabled dashboard with forecasting and insights to predict billing loss trends and drive data-driven optimization decisions.
+    </p>
+  </div>
+
+  <div class="bg-blue-50 rounded-lg px-3 py-2">
+    <p class="text-xs text-muted font-medium">Key Result</p>
+    <p class="text-sm font-bold text-brand mt-0.5">
+     Identified 15%+ revenue leakage across projects and departments <br>
+    Achieved 58.33% reduction in billing loss trend over a one-month period <br>
+    Detected idle time and timesheet errors as primary drivers of billing inefficiency <br>
+    Improved operational planning by forecasting 14-day future billing trends <br>
+    Highlighted high-loss departments and employees, enabling targeted interventions <br>
+    Provided AI-based recommendations that improved resource utilization (97%) <br>
+    </p>
+  </div>
+
+  <a href="https://github.com/kareem-2413/Billing-loss-dashboard-for-service-based-companies" target="_blank"
+     class="btn-outline py-2 text-center justify-center text-sm">
+    <i class="fab fa-github text-xs"></i> View Project
+  </a>
+
+</div>
+
+          <!-- HR Attrition -->
+          <div class="project-card">
+            <div class="project-slider">
+    <img src="tablue.jpg" class="slide" alt="Billing Trends">
+    <img src="tablue.jpg" class="slide" alt="Billing Insights">
+  </div>
+            <div class="flex flex-wrap gap-1.5">
+              <span class="tag green">Tableau</span>
+              <span class="tag green">Python</span>
+              <span class="tag">HR</span>
+            </div>
+            <div>
+              <h3 class="font-bold text-gray-900 text-base leading-tight">
+                HR Attrition Dashboard
+              </h3>
+              <p class="text-xs text-muted mt-1">
+      Analyzed employee attrition patterns across departments, job roles, and demographics to identify key drivers of workforce turnover.<br>
+      Built an interactive dashboard to track attrition trends, satisfaction metrics, and high-risk segments for improving retention strategies.
+              </p>
+            </div>
+            <div class="bg-green-50 rounded-lg px-3 py-2">
+              <p class="text-xs text-muted font-medium">Key Result</p>
+              <p class="text-sm font-bold text-accent mt-0.5">
+                Identified highest attrition in Sales and R&D departments, enabling targeted retention strategies<br>
+            Detected low job satisfaction and work-life balance as primary drivers of employee turnover<br>
+         Highlighted mid-age group (25–34) as highest attrition segment<br>
+       Revealed Laboratory Technician and Sales Executive roles as most affected by attrition<br> 
+        Improved HR decision-making by tracking monthly attrition trends and employee risk factors<br>
+              </p>
+            </div>
+            <a href="https://github.com/kareem-2413/HR-Analysis-dashboard-tablue-" target="_blank"
+               class="btn-outline py-2 text-center justify-center text-sm"
+               style="color:#10B981; border-color:#10B981;">
+              <i class="fab fa-github text-xs"></i> View Project
+            </a>
+          </div>
+
+          <!-- Pizza Sales -->
+          <div class="project-card">
+            <div class="project-slider">
+    <img src="pizza1.png" class="slide" alt="Billing Trends">
+    <img src="pizza2.png" class="slide" alt="Billing Insights">
+  </div>
+            <div class="flex flex-wrap gap-1.5">
+              <span class="tag">SQL</span>
+              <span class="tag">Power BI</span>
+              <span class="tag orange">Sales</span>
+            </div>
+            <div>
+              <h3 class="font-bold text-gray-900 text-base leading-tight">
+                Pizza Sales Dashboard
+              </h3>
+              <p class="text-xs text-muted mt-1">
+ Analyzed pizza sales data to evaluate revenue trends, customer preferences, and product performance across categories, sizes, and time periods.<br>
+Built an interactive dashboard to track sales patterns, identify top and low-performing products, and support data-driven business decisions.
+              </p>
+            </div>
+            <div class="bg-orange-50 rounded-lg px-3 py-2">
+              <p class="text-xs text-muted font-medium">Key Result</p>
+              <p class="text-sm font-bold text-orange-600 mt-0.5">
+                Generated $817K+ total revenue with ~49K orders, identifying overall sales performance trends<br>
+Identified Friday as peak sales day (34.8% higher than lowest day), improving demand planning<br>
+Revealed Classic category contributing ~26.9% of total revenue, making it the top-performing segment<br>
+Found Large size pizzas contributing ~45% of total sales, indicating strong customer preference<br>
+Identified top-selling pizzas (Thai Chicken, BBQ Chicken) and bottom performers to optimize product strategy<br>
+Analyzed daily and monthly trends to detect seasonal demand fluctuations and peak sales periods<br>
+              </p>
+            </div>
+            <a href="https://github.com/kareem-2413/pizza-sales-analysis" target="_blank"
+               class="btn-outline py-2 text-center justify-center text-sm"
+               style="color:#EA580C; border-color:#EA580C;">
+              <i class="fab fa-github text-xs"></i> View Project
+            </a>
+          </div>
+          <!-- health care -->
+          <div class="project-card">
+            <div class="project-slider">
+    <img src="healthcare1.png" class="slide" alt="Billing Trends">
+    <img src="healthcare2.png" class="slide" alt="Billing Insights">
+  </div>
+            <div class="flex flex-wrap gap-1.5">
+              <span class="tag">SQL</span>
+              <span class="tag">Power BI</span>
+              <span class="tag orange">Sales</span>
+            </div>
+            <div>
+              <h3 class="font-bold text-gray-900 text-base leading-tight">
+                Healthcare analysis dashboard
+              </h3>
+              <p class="text-xs text-muted mt-1">
+ Analyzed patient visit data to uncover patterns in demographics, department referrals, wait times, and satisfaction levels across healthcare services.<br>
+Built an interactive dashboard to monitor patient flow, identify bottlenecks, and support data-driven improvements in healthcare operations.
+              </p>
+            </div>
+            <div class="bg-green-50 rounded-lg px-3 py-2">
+              <p class="text-xs text-muted font-medium">Key Result</p>
+              <p class="text-sm font-bold text-green-600 mt-0.5">
+                Analyzed 9,200+ patient visits, identifying higher demand during weekdays compared to weekends<br>
+Found average wait time of 35 minutes, indicating operational inefficiencies in patient flow<br>
+Identified General Practice and Orthopedics as top referral departments, handling majority of cases<br>
+Detected dominant patient age group (16–45) with balanced gender distribution (~50/50)<br>
+Revealed peak visit trends in Q2 and morning hours, supporting better resource planning<br>
+Highlighted moderate satisfaction score (5/10), indicating need for improved patient experience<br>
+              </p>
+            </div>
+            <a href="https://github.com/kareem-2413/Healthcare-analysis" target="_blank"
+               class="btn-outline py-2 text-center justify-center text-sm"
+               style="color:#EA580C; border-color:#EA580C;">
+              <i class="fab fa-github text-xs"></i> View Project
+            </a>
+          </div>
+
+        </div>
+
+        
+      </section>
+      <!-- ══════════════════════════════════════════
+           SECTION 5 — AUTOMATION PROJECTS & TOOLS
+      ══════════════════════════════════════════ -->
+      <section id="featured" class="mb-10 fade-up">
+        <div class="section-title"> AUTOMATION PROJECT & TOOLS </div>
+     <!-- Primary 3 cards -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-5">
+       <!-- AI FARM INTELLIGENCE DASHBOARD -->
+<div class="project-card" data-category="sql bi excel">
+
+  <!-- VIDEO ONLY -->
+  <div class="project-slider">
+    <video class="slide active"
+           src="ai farm dashboard.webm"
+           autoplay
+           muted
+           loop
+           playsinline>
+    </video>
+  </div>
+
+  <!-- TAGS -->
+  <div class="flex flex-wrap gap-1.5">
+    <span class="tag">SQL</span>
+    <span class="tag">Power BI</span>
+    <span class="tag orange">Excel</span>
+  </div>
+
+  <!-- TITLE -->
+  <div>
+    <h3 class="font-bold text-gray-900 text-base leading-tight">
+      AI-Driven Agricultural Decision Support System
+    </h3>
+    <p class="text-xs text-muted mt-1">
+      Built an AI-powered agricultural analytics system integrating real-time weather and market data to optimize farming decisions such as irrigation, pesticide application, and crop selling strategies.<br>
+Developed an automated, data-driven dashboard that delivers daily insights and predictive-ready analytics to improve farm productivity and profitability.
+    </p>
+  </div>
+
+  <!-- RESULT -->
+  <div class="bg-blue-50 rounded-lg px-3 py-2">
+    <p class="text-xs text-muted font-medium">Key Result</p>
+    <p class="text-sm font-bold text-brand mt-0.5">
+      Automated daily data pipeline (6 AM IST), eliminating manual data collection and ensuring real-time decision support<br>
+Integrated weather + multi-market price data, enabling farmers to make data-driven irrigation and selling decisions<br>
+Reduced decision uncertainty by providing AI-based recommendations for crop management actions<br>
+Enabled monitoring of multiple commodities (Chilli, Cotton, Mango, Papaya) in a single unified dashboard<br>
+Built a scalable system ready for ML forecasting models, supporting future predictive analytics integration<br>
+Delivered a real-time interactive dashboard, improving accessibility and usability for non-technical users<br>
+    </p>
+  </div>
+
+  <!-- BUTTON -->
+  <a href="https://farm-intelligence-analytics-dashboard-9wca22appgqqextvviqz2cp.streamlit.app/" target="_blank"
+     class="btn-outline py-2 text-center justify-center text-sm">
+    <i class="fab fa-github text-xs"></i> View Project
+  </a>
+
+</div>
+          <!-- DATA CLEANING TOOL -->
+          
+<div class="project-card" data-category="sql bi excel">
+
+  <!-- VIDEO ONLY -->
+  <div class="project-slider">
+    <video class="slide active"
+           src="data cleaning.webm"
+           autoplay
+           muted
+           loop
+           playsinline>
+    </video>
+  </div>
+
+  <!-- TAGS -->
+  <div class="flex flex-wrap gap-1.5">
+    <span class="tag">SQL</span>
+    <span class="tag">Power BI</span>
+    <span class="tag orange">Excel</span>
+  </div>
+
+  <!-- TITLE -->
+  <div>
+    <h3 class="font-bold text-gray-900 text-base leading-tight">
+      Python-Based Data Cleaning & Exploratory Analysis Platform
+    </h3>
+    <p class="text-xs text-muted mt-1">
+      Developed an automated data cleaning and preprocessing assistant to streamline tasks such as missing value handling, outlier detection, and data transformation.<br>
+Built an interactive Streamlit-based tool with integrated EDA, metadata management, and export features to improve analyst productivity and data quality.
+    </p>
+  </div>
+
+  <!-- RESULT -->
+  <div class="bg-green-50 rounded-lg px-3 py-2">
+    <p class="text-xs text-muted font-medium">Key Result</p>
+   <p class="text-sm font-bold text-green-600 mt-0.5">
+    Automated end-to-end data preprocessing workflow, reducing manual cleaning effort significantly<br>
+Enabled handling of missing values, outliers, and datatype corrections in a unified interface<br>
+Integrated EDA features (correlation, distributions, summaries) for faster data understanding<br>
+Introduced metadata generation and export, improving data documentation and governance<br>
+Built undo/redo and action logging system, ensuring transparency and reproducibility<br>
+Supported multi-format export (CSV, Excel, JSON) with metadata integration<br>
+    </p>
+  </div>
+
+  <!-- BUTTON -->
+  <a href="https://kareem-bhai-data-cleaning-assistant-ckicbcsxhkwzjz3qizznze.streamlit.app/" target="_blank"
+     class="btn-outline py-2 text-center justify-center text-sm">
+    <i class="fab fa-github text-xs"></i> View Project
+  </a>
+
+</div>
+     </div>
+ </section>
+      
+
+      <!-- ══════════════════════════════════════════
+           WORK EXPERIENCE
+      ══════════════════════════════════════════ -->
+      <section id="internships" class="mb-10 fade-up">
+        <div class="section-title">Work Experience</div>
+
+        <div class="flex flex-col gap-4">
+
+          <!-- Carelon -->
+          <div class="intern-card">
+            <div class="flex-shrink-0 w-10 h-10 rounded-lg flex items-center justify-center
+                        text-white font-bold text-sm" style="background:#10B981;">C</div>
+            <div class="flex-1">
+              <div class="flex flex-wrap items-start justify-between gap-2">
+                <div>
+                  <h3 class="font-bold text-gray-900 text-sm">
+                    U.S. Healthcare Claims Examiner
+                  </h3>
+                  <p class="text-xs text-accent font-semibold">Carelon Global Solutions</p>
+                </div>
+                <span class="text-xs text-muted bg-gray-100 px-2 py-1 rounded-full">
+                  DEC 2022-FEB 2024
+                </span>
+              </div>
+              <ul class="mt-2 space-y-1">
+                <li class="text-xs text-black-600 flex gap-2">
+                  <span class="text-green-500 mt-0.5 flex-shrink-0">▸</span>
+                  Reviewed and processed US healthcare insurance claims to ensure accuracy and compliance with guidelines, achieving a 98%+ accuracy rate and contributing to efficient claims management.
+                </li>
+                <li class="text-xs text-black-600 flex gap-2">
+                  <span class="text-green-500 mt-0.5 flex-shrink-0">▸</span>
+                  Identified and corrected discrepancies in claims such as missing or incorrect information before releasing payments.
+                </li>
+                <li class="text-xs text-black-600 flex gap-2">
+                  <span class="text-green-500 mt-0.5 flex-shrink-0">▸</span>
+                  Ensured timely approval and settlement of claims based on policy rules.
+                </li>
+                <li class="text-xs text-black-600 flex gap-2">
+                  <span class="text-green-500 mt-0.5 flex-shrink-0">▸</span>
+                  Maintained and updated MIS reports in Excel to track claim status and daily work progress.
+                </li>
+                <li class="text-xs text-black-600 flex gap-2">
+                  <span class="text-green-500 mt-0.5 flex-shrink-0">▸</span>
+                  Used basic Excel functions and Pivot Tables to organize and summarize claim data.
+                </li>
+                <li class="text-xs text-black-600 flex gap-2">
+                  <span class="text-green-500 mt-0.5 flex-shrink-0">▸</span>
+                 Coordinated with team members to resolve claim-related issues and ensure smooth workflow.
+                </li>
+                <li class="text-xs text-black-600 flex gap-2">
+                  <span class="text-green-500 mt-0.5 flex-shrink-0">▸</span>
+                  Handled a high volume of claims while maintaining accuracy and turnaround time.
+                </li>
+                <li class="text-xs text-black-600 flex gap-2">
+                  <span class="text-green-500 mt-0.5 flex-shrink-0">▸</span>
+                  Reported daily updates and performance metrics to the manager.
+                </li>
+
+
+              </ul>
+            </div>
+          </div>
+
+        </div>
+      </section>
+      <!-- ══════════════════════════════════════════
+           SECTION 4 — SKILLS (EVIDENCE-BASED)
+      ══════════════════════════════════════════ -->
+      <section id="skills" class="mb-10 fade-up">
+        <div class="section-title">Skills · Evidence Based</div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+
+          <!-- SQL -->
+          <div class="skill-row">
+            <div class="skill-icon-box" style="background:#EFF6FF;">
+              <i class="fas fa-database" style="color:#2563EB;"></i>
+            </div>
+            <div class="flex-1">
+              <div class="flex items-center justify-between">
+                <span class="text-sm font-semibold text-gray-800">SQL</span>
+                <span class="tag">Advanced</span>
+              </div>
+              <p class="text-xs text-muted mt-1">
+                Billing loss detection · Claims audit queries · Joins, CTEs, Window functions
+              </p>
+              <div class="stat-bar-bg">
+                <div class="stat-bar-fill" style="width:90%;"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Power BI -->
+          <div class="skill-row">
+            <div class="skill-icon-box" style="background:#FFF7ED;">
+              <i class="fas fa-chart-pie" style="color:#EA580C;"></i>
+            </div>
+            <div class="flex-1">
+              <div class="flex items-center justify-between">
+                <span class="text-sm font-semibold text-gray-800">Power BI</span>
+                <span class="tag orange">Advanced</span>
+              </div>
+              <p class="text-xs text-muted mt-1">
+                Built 5+ interactive dashboards · DAX measures · Report automation
+              </p>
+              <div class="stat-bar-bg">
+                <div class="stat-bar-fill" style="width:88%;"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Python -->
+          <div class="skill-row">
+            <div class="skill-icon-box" style="background:#ECFDF5;">
+              <i class="fab fa-python" style="color:#10B981;"></i>
+            </div>
+            <div class="flex-1">
+              <div class="flex items-center justify-between">
+                <span class="text-sm font-semibold text-gray-800">Python</span>
+                <span class="tag green">Intermediate</span>
+              </div>
+              <p class="text-xs text-muted mt-1">
+                Data cleaning · EDA pipelines · Pandas, NumPy, Scikit-learn · ML models
+              </p>
+              <div class="stat-bar-bg">
+                <div class="stat-bar-fill" style="width:80%;"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tableau -->
+          <div class="skill-row">
+            <div class="skill-icon-box" style="background:#F5F3FF;">
+              <i class="fas fa-chart-line" style="color:#7C3AED;"></i>
+            </div>
+            <div class="flex-1">
+              <div class="flex items-center justify-between">
+                <span class="text-sm font-semibold text-gray-800">Tableau</span>
+                <span class="tag purple">Intermediate</span>
+              </div>
+              <p class="text-xs text-muted mt-1">
+                HR attrition viz · Gen-Z survey dashboards · Leadership reporting
+              </p>
+              <div class="stat-bar-bg">
+                <div class="stat-bar-fill"
+                     style="width:78%; background:linear-gradient(90deg,#7C3AED,#10B981);">
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Excel -->
+          <div class="skill-row">
+            <div class="skill-icon-box" style="background:#F0FDF4;">
+              <i class="fas fa-file-excel" style="color:#16A34A;"></i>
+            </div>
+            <div class="flex-1">
+              <div class="flex items-center justify-between">
+                <span class="text-sm font-semibold text-gray-800">Excel / Google Sheets</span>
+                <span class="tag green">Advanced</span>
+              </div>
+              <p class="text-xs text-muted mt-1">
+                Pivot tables · VLOOKUP · Data validation · Claims reconciliation
+              </p>
+              <div class="stat-bar-bg">
+                <div class="stat-bar-fill"
+                     style="width:85%; background:linear-gradient(90deg,#16A34A,#10B981);">
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- ML -->
+          <div class="skill-row">
+            <div class="skill-icon-box" style="background:#FFF1F2;">
+              <i class="fas fa-brain" style="color:#E11D48;"></i>
+            </div>
+            <div class="flex-1">
+              <div class="flex items-center justify-between">
+                <span class="text-sm font-semibold text-gray-800">Machine Learning</span>
+                <span class="tag" style="background:#FFF1F2; color:#E11D48;">Developing</span>
+              </div>
+              <p class="text-xs text-muted mt-1">
+                Regression · Classification · Crop yield forecasting · Scikit-learn
+              </p>
+              <div class="stat-bar-bg">
+                <div class="stat-bar-fill"
+                     style="width:65%; background:linear-gradient(90deg,#E11D48,#EA580C);">
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+      <!-- ══════════════════════════════════════════
+           SECTION 6 — CERTIFICATES
+      ══════════════════════════════════════════ -->
+      <section id="certs" class="mb-10 fade-up">
+        <div class="section-title">Certifications · 7 Credentials</div>
+
+        <!-- Auto-scrolling marquee -->
+        <div class="overflow-hidden rounded-xl">
+          <div class="cert-track">
+            <img src="Data_analysis_essentials.jpg" class="cert-img" alt="Data Analysis Essentials" />
+            <img src="Free_code_camp.jpg"           class="cert-img" alt="FreeCodeCamp" />
+            <img src="Guvi_certificate.png"         class="cert-img" alt="GUVI Certificate" />
+            <img src="Data_science.jpg"             class="cert-img" alt="Data Science" />
+            <img src="Tata_certificate.jpg"         class="cert-img" alt="Tata" />
+            <img src="prompt_engineering_certificate.jpg" class="cert-img" alt="Prompt Engineering" />
+            <img src="Accenture_certificate.jpg"    class="cert-img" alt="Accenture" />
+            <!-- Duplicate set for seamless loop -->
+            <img src="Data_analysis_essentials.jpg" class="cert-img" alt="Data Analysis Essentials" />
+            <img src="Free_code_camp.jpg"           class="cert-img" alt="FreeCodeCamp" />
+            <img src="Guvi_certificate.png"         class="cert-img" alt="GUVI Certificate" />
+            <img src="Data_science.jpg"             class="cert-img" alt="Data Science" />
+            <img src="Tata_certificate.jpg"         class="cert-img" alt="Tata" />
+            <img src="prompt_engineering_certificate.jpg" class="cert-img" alt="Prompt Engineering" />
+            <img src="Accenture_certificate.jpg"    class="cert-img" alt="Accenture" />
+          </div>
+        </div>
+
+        <!-- Cert label grid -->
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 mt-4">
+          <div class="flex items-center gap-2 bg-white rounded-lg px-3 py-2 border border-gray-200">
+            <i class="fas fa-check-circle text-accent text-sm"></i>
+            <span class="text-xs font-medium">Data Analysis Essentials</span>
+          </div>
+          <div class="flex items-center gap-2 bg-white rounded-lg px-3 py-2 border border-gray-200">
+            <i class="fas fa-check-circle text-accent text-sm"></i>
+            <span class="text-xs font-medium">FreeCodeCamp</span>
+          </div>
+          <div class="flex items-center gap-2 bg-white rounded-lg px-3 py-2 border border-gray-200">
+            <i class="fas fa-check-circle text-accent text-sm"></i>
+            <span class="text-xs font-medium">GUVI · Data Science</span>
+          </div>
+          <div class="flex items-center gap-2 bg-white rounded-lg px-3 py-2 border border-gray-200">
+            <i class="fas fa-check-circle text-accent text-sm"></i>
+            <span class="text-xs font-medium">Tata · Prompt Engineering</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════════════════════════════════════
+           SECTION 7 — CONTACT / CTA
+      ══════════════════════════════════════════ -->
+      <section id="contact" class="mb-10 fade-up">
+        <div class="section-title">Contact · Let's Connect</div>
+
+        <!-- CTA banner -->
+        <div class="rounded-2xl p-6 mb-6 flex flex-wrap items-center justify-between gap-4"
+             style="background:linear-gradient(135deg,#2563EB 0%,#1d4ed8 60%,#10B981 100%);">
+          <div>
+            <p class="font-display font-bold text-white text-lg">
+              Open to full-time Data Analyst roles
+            </p>
+            <p class="text-blue-100 text-sm mt-1">
+              Healthcare · Finance · E-commerce · SaaS
+            </p>
+          </div>
+          <div class="flex gap-3">
+            <a href="shaik kareem basha Resume.pdf" download
+               class="px-5 py-2.5 bg-white text-brand rounded-lg font-semibold text-sm
+                      hover:bg-blue-50 transition flex items-center gap-2">
+              <i class="fas fa-download text-xs"></i> Resume
+            </a>
+            <a href="https://www.linkedin.com/in/kareembashaanalyst/" target="_blank"
+               class="px-5 py-2.5 bg-white/20 text-white rounded-lg font-semibold text-sm
+                      hover:bg-white/30 transition border border-white/30 flex items-center gap-2">
+              <i class="fab fa-linkedin text-xs"></i> LinkedIn
+            </a>
+          </div>
+        </div>
+
+        <!-- Contact links -->
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+
+          <a href="mailto:kareembashashaik24@gmail.com" class="contact-link">
+            <span class="w-9 h-9 rounded-lg flex items-center justify-center"
+                  style="background:#EFF6FF;">
+              <i class="fas fa-envelope text-brand text-sm"></i>
+            </span>
+            <div>
+              <p class="font-semibold text-gray-800 text-xs">Email</p>
+              <p class="text-xs text-muted">kareembashashaik2401@gmail.com</p>
+            </div>
+          </a>
+
+          <a href="tel:9381582968" class="contact-link">
+            <span class="w-9 h-9 rounded-lg flex items-center justify-center"
+                  style="background:#ECFDF5;">
+              <i class="fas fa-phone text-accent text-sm"></i>
+            </span>
+            <div>
+              <p class="font-semibold text-gray-800 text-xs">Phone</p>
+              <p class="text-xs text-muted">+91 9381582968</p>
+            </div>
+          </a>
+
+          <a href="https://wa.me/919381582968" target="_blank" class="contact-link">
+            <span class="w-9 h-9 rounded-lg flex items-center justify-center"
+                  style="background:#F0FDF4;">
+              <i class="fab fa-whatsapp text-green-600 text-sm"></i>
+            </span>
+            <div>
+              <p class="font-semibold text-gray-800 text-xs">WhatsApp</p>
+              <p class="text-xs text-muted">Message directly</p>
+            </div>
+          </a>
+
+          <a href="https://github.com/kareem-2413" target="_blank" class="contact-link">
+            <span class="w-9 h-9 rounded-lg flex items-center justify-center bg-gray-100">
+              <i class="fab fa-github text-gray-700 text-sm"></i>
+            </span>
+            <div>
+              <p class="font-semibold text-gray-800 text-xs">GitHub</p>
+              <p class="text-xs text-muted">kareem-2413</p>
+            </div>
+          </a>
+
+        </div>
+      </section>
+
+      <!-- ── Footer ── -->
+      <footer class="border-t border-gray-200 pt-6 pb-8 text-center">
+        <p class="text-xs text-muted">© 2025 Kareem Basha Shaik · Data Analyst Portfolio</p>
+        <p class="text-xs text-muted mt-1">
+          Built as a recruiter decision dashboard · Kurnool, Andhra Pradesh, IN
+        </p>
+      </footer>
+
+    </div><!-- /scroll-area -->
+  </div><!-- /main-content -->
+
+</div><!-- /layout -->
+
+<!-- ── JavaScript (loaded at end of body for performance) ── -->
+<script src="script.js"></script>
+
+</body>
+</html>
